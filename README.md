@@ -70,6 +70,15 @@ World Bank - International Debt Statistics
 
 ---
 
+## Dataset Note
+
+The cleaned dataset is not included due to GitHub file size limits.
+
+To generate it, run:
+python scripts/data_cleaning.py
+
+---
+
 ## 💭 Final Thoughts
 
 This project helped me understand how to handle large datasets, write SQL queries, and build something end-to-end instead of just doing isolated tasks.
